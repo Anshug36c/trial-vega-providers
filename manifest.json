@@ -277,5 +277,14 @@
     "type": "global",
     "hasSettings": true,
     "disabled": false
+  },
+  {
+    "display_name": "Ghostflix",
+    "value": "ghostflix",
+    "version": "1.0",
+    "icon": "https://ghostflix.st/brand/ghostflix-g-192.png",
+    "type": "global",
+    "hasSettings": true,
+    "disabled": false
   }
 ]
