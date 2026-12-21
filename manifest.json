@@ -178,5 +178,14 @@
     "type": "global",
     "hasSettings": true,
     "disabled": false
+  },
+  {
+    "display_name": "Vuflix",
+    "value": "vuflix",
+    "version": "1.0",
+    "icon": "https://vuflix.co/assets/img/logo-vuflix.webp",
+    "type": "global",
+    "hasSettings": true,
+    "disabled": false
   }
 ]
