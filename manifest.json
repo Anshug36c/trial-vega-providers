@@ -376,5 +376,14 @@
     "type": "global",
     "hasSettings": true,
     "disabled": false
+  },
+  {
+    "display_name": "MovieBite",
+    "value": "moviebite",
+    "version": "1.0",
+    "icon": "https://moviebite.org/favicon.ico",
+    "type": "global",
+    "hasSettings": true,
+    "disabled": false
   }
 ]
