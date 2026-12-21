@@ -268,5 +268,14 @@
     "type": "global",
     "hasSettings": true,
     "disabled": false
+  },
+  {
+    "display_name": "Nexa",
+    "value": "nexa",
+    "version": "1.0",
+    "icon": "https://nexa.mov/favicon-48.png",
+    "type": "global",
+    "hasSettings": true,
+    "disabled": false
   }
 ]
