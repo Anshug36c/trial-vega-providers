@@ -664,5 +664,32 @@
     "type": "global",
     "hasSettings": true,
     "disabled": false
+  },
+  {
+    "display_name": "Netshows",
+    "value": "netshows",
+    "version": "1.0",
+    "icon": "https://netshows.xyz/favicon.ico",
+    "type": "global",
+    "hasSettings": true,
+    "disabled": false
+  },
+  {
+    "display_name": "YouShows",
+    "value": "youshows",
+    "version": "1.0",
+    "icon": "https://youshows.org/favicon.ico",
+    "type": "global",
+    "hasSettings": true,
+    "disabled": false
+  },
+  {
+    "display_name": "FlixTrz",
+    "value": "flixtrz",
+    "version": "1.0",
+    "icon": "https://flixtrz.com/favicon.ico",
+    "type": "global",
+    "hasSettings": true,
+    "disabled": false
   }
 ]
