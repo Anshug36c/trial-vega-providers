@@ -367,5 +367,14 @@
     "type": "global",
     "hasSettings": true,
     "disabled": false
+  },
+  {
+    "display_name": "Reelby",
+    "value": "reelby",
+    "version": "1.0",
+    "icon": "https://reelby.st/favicon.ico",
+    "type": "global",
+    "hasSettings": true,
+    "disabled": false
   }
 ]
