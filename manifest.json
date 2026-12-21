@@ -223,5 +223,14 @@
     "type": "global",
     "hasSettings": true,
     "disabled": false
+  },
+  {
+    "display_name": "Sleepy",
+    "value": "sleepy",
+    "version": "1.0",
+    "icon": "https://sleepy.lat/favicon.svg?v=3",
+    "type": "global",
+    "hasSettings": true,
+    "disabled": false
   }
 ]
