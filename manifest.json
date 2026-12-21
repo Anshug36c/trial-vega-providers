@@ -619,5 +619,14 @@
     "type": "global",
     "hasSettings": true,
     "disabled": false
+  },
+  {
+    "display_name": "Aether",
+    "value": "aether",
+    "version": "1.0",
+    "icon": "https://aether.st/favicon.ico",
+    "type": "global",
+    "hasSettings": true,
+    "disabled": false
   }
 ]
