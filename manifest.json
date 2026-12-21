@@ -79,5 +79,14 @@
     "type": "global",
     "hasSettings": true,
     "disabled": false
+  },
+  {
+    "display_name": "7Shows",
+    "value": "7shows",
+    "version": "1.0",
+    "icon": "https://7shows.st/favicon.png?v=2",
+    "type": "global",
+    "hasSettings": true,
+    "disabled": false
   }
 ]
