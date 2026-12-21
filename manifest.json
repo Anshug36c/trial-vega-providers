@@ -511,5 +511,23 @@
     "type": "global",
     "hasSettings": true,
     "disabled": false
+  },
+  {
+    "display_name": "VidPlay",
+    "value": "vidplay",
+    "version": "1.0",
+    "icon": "https://vidplay.to/favicon.ico",
+    "type": "global",
+    "hasSettings": true,
+    "disabled": false
+  },
+  {
+    "display_name": "Nflix",
+    "value": "nflixtv",
+    "version": "1.0",
+    "icon": "https://nflixtv.eu/favicon.ico",
+    "type": "global",
+    "hasSettings": true,
+    "disabled": false
   }
 ]
