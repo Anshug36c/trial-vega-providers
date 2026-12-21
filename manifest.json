@@ -574,5 +574,14 @@
     "type": "global",
     "hasSettings": true,
     "disabled": false
+  },
+  {
+    "display_name": "Nxsha",
+    "value": "nxsha",
+    "version": "1.0",
+    "icon": "https://web.nxsha.app/favicon.ico",
+    "type": "global",
+    "hasSettings": true,
+    "disabled": false
   }
 ]
