@@ -313,5 +313,14 @@
     "type": "global",
     "hasSettings": true,
     "disabled": false
+  },
+  {
+    "display_name": "Reeflix",
+    "value": "reeflix",
+    "version": "1.0",
+    "icon": "https://reeflix.st/images/logo/logo.png",
+    "type": "global",
+    "hasSettings": true,
+    "disabled": false
   }
 ]
