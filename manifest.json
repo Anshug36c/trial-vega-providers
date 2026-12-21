@@ -340,5 +340,14 @@
     "type": "global",
     "hasSettings": true,
     "disabled": false
+  },
+  {
+    "display_name": "SnugTV",
+    "value": "snug",
+    "version": "1.0",
+    "icon": "https://snugtv.one/favicon.ico",
+    "type": "global",
+    "hasSettings": true,
+    "disabled": false
   }
 ]
