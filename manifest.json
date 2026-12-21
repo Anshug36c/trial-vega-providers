@@ -124,5 +124,14 @@
     "type": "global",
     "hasSettings": true,
     "disabled": false
+  },
+  {
+    "display_name": "SweetFox",
+    "value": "sweetfox",
+    "version": "1.0",
+    "icon": "https://sweetfox.st/assets/sweetfox-mark.svg",
+    "type": "global",
+    "hasSettings": true,
+    "disabled": false
   }
 ]
