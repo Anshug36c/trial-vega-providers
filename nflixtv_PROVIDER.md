@@ -5,7 +5,7 @@ nflixtv.cc redirects here). Verified live 2026-12-21.
 
 ## Catalog / search / meta / episodes
 
- brand) is a custom-JS site whose TMDB metadata
+ The site (brand Nflix) is a custom-JS site whose TMDB metadata
 is proxied server-side via `/api/tmdb/{path}` on
 nflixtv.eu (`window.SF_CONFIG`: "TMDB metadata is
 proxied server-side via /api/tmdb (no client API

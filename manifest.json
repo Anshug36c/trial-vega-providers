@@ -529,5 +529,14 @@
     "type": "global",
     "hasSettings": true,
     "disabled": false
+  },
+  {
+    "display_name": "VaultPlayer",
+    "value": "vaultplayer",
+    "version": "1.0",
+    "icon": "https://vaultplayer.co.uk/favicon.ico",
+    "type": "global",
+    "hasSettings": true,
+    "disabled": false
   }
 ]
