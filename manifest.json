@@ -493,5 +493,14 @@
     "type": "global",
     "hasSettings": true,
     "disabled": false
+  },
+  {
+    "display_name": "CinemaOS",
+    "value": "cinemaos",
+    "version": "1.0",
+    "icon": "https://cinemaos.in/favicon.ico",
+    "type": "global",
+    "hasSettings": true,
+    "disabled": false
   }
 ]
