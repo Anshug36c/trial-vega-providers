@@ -331,5 +331,14 @@
     "type": "global",
     "hasSettings": true,
     "disabled": false
+  },
+  {
+    "display_name": "Bingr",
+    "value": "bingr",
+    "version": "1.0",
+    "icon": "https://bingr.st/favicon.ico",
+    "type": "global",
+    "hasSettings": true,
+    "disabled": false
   }
 ]
