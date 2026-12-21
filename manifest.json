@@ -538,5 +538,32 @@
     "type": "global",
     "hasSettings": true,
     "disabled": false
+  },
+  {
+    "display_name": "Willow",
+    "value": "willow",
+    "version": "1.0",
+    "icon": "https://willowmovies.com/favicon.ico",
+    "type": "global",
+    "hasSettings": true,
+    "disabled": false
+  },
+  {
+    "display_name": "FlixHeaven",
+    "value": "flixheaven",
+    "version": "1.0",
+    "icon": "https://flixheaven.com/favicon.ico",
+    "type": "global",
+    "hasSettings": true,
+    "disabled": false
+  },
+  {
+    "display_name": "CineBros",
+    "value": "cinebros",
+    "version": "1.0",
+    "icon": "https://cinebros.net/favicon.ico",
+    "type": "global",
+    "hasSettings": true,
+    "disabled": false
   }
 ]
