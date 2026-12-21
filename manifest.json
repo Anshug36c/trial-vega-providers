@@ -448,5 +448,14 @@
     "type": "global",
     "hasSettings": true,
     "disabled": false
+  },
+  {
+    "display_name": "Cinetaro",
+    "value": "cinetaro",
+    "version": "1.0",
+    "icon": "https://cinetaro.mov/favicon.ico",
+    "type": "global",
+    "hasSettings": true,
+    "disabled": false
   }
 ]
