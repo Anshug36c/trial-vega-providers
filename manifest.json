@@ -394,5 +394,14 @@
     "type": "global",
     "hasSettings": true,
     "disabled": false
+  },
+  {
+    "display_name": "NomorFlix",
+    "value": "nomorflix",
+    "version": "1.0",
+    "icon": "https://nomorflix.cc/favicon.ico",
+    "type": "global",
+    "hasSettings": true,
+    "disabled": false
   }
 ]
