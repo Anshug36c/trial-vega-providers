@@ -385,5 +385,14 @@
     "type": "global",
     "hasSettings": true,
     "disabled": false
+  },
+  {
+    "display_name": "SvStream",
+    "value": "svstream",
+    "version": "1.0",
+    "icon": "https://svstream.cc/favicon.ico",
+    "type": "global",
+    "hasSettings": true,
+    "disabled": false
   }
 ]
