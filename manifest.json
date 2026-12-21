@@ -610,5 +610,14 @@
     "type": "global",
     "hasSettings": true,
     "disabled": false
+  },
+  {
+    "display_name": "Cinefork",
+    "value": "cinefork",
+    "version": "1.0",
+    "icon": "https://cinefork.net/favicon.ico",
+    "type": "global",
+    "hasSettings": true,
+    "disabled": false
   }
 ]
