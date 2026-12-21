@@ -160,5 +160,14 @@
     "type": "global",
     "hasSettings": true,
     "disabled": false
+  },
+  {
+    "display_name": "BingeBang",
+    "value": "bingebang",
+    "version": "1.0",
+    "icon": "https://bingebang.sx/favicon-32x32.png",
+    "type": "global",
+    "hasSettings": true,
+    "disabled": false
   }
 ]
