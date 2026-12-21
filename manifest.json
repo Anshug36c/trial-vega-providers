@@ -583,5 +583,14 @@
     "type": "global",
     "hasSettings": true,
     "disabled": false
+  },
+  {
+    "display_name": "MovieNerds",
+    "value": "movieners",
+    "version": "1.0",
+    "icon": "https://movienerds.site/favicon.ico",
+    "type": "global",
+    "hasSettings": true,
+    "disabled": false
   }
 ]
