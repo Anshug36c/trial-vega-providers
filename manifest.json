@@ -349,5 +349,14 @@
     "type": "global",
     "hasSettings": true,
     "disabled": false
+  },
+  {
+    "display_name": "ThugTV",
+    "value": "thug",
+    "version": "1.0",
+    "icon": "https://thugtv.cc/favicon.ico",
+    "type": "global",
+    "hasSettings": true,
+    "disabled": false
   }
 ]
