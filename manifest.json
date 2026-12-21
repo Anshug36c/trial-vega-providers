@@ -439,5 +439,14 @@
     "type": "global",
     "hasSettings": true,
     "disabled": false
+  },
+  {
+    "display_name": "Rivo",
+    "value": "rivo",
+    "version": "1.0",
+    "icon": "https://rivo.st/favicon.ico",
+    "type": "global",
+    "hasSettings": true,
+    "disabled": false
   }
 ]
