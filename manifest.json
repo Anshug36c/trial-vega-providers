@@ -466,5 +466,14 @@
     "type": "global",
     "hasSettings": true,
     "disabled": false
+  },
+  {
+    "display_name": "4Movie",
+    "value": "4movie",
+    "version": "1.0",
+    "icon": "https://4movie.in/favicon.ico",
+    "type": "global",
+    "hasSettings": true,
+    "disabled": false
   }
 ]
