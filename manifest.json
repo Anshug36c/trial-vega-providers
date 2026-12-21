@@ -142,5 +142,14 @@
     "type": "global",
     "hasSettings": true,
     "disabled": false
+  },
+  {
+    "display_name": "CineLite",
+    "value": "cinelite",
+    "version": "1.0",
+    "icon": "https://cinelite.st/favicon-96.png",
+    "type": "global",
+    "hasSettings": true,
+    "disabled": false
   }
 ]
