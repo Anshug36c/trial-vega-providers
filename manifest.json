@@ -97,5 +97,14 @@
     "type": "global",
     "hasSettings": true,
     "disabled": false
+  },
+  {
+    "display_name": "Atlantic",
+    "value": "atlantic",
+    "version": "1.0",
+    "icon": "https://atlantic.st/icon.svg",
+    "type": "global",
+    "hasSettings": true,
+    "disabled": false
   }
 ]
