@@ -592,5 +592,14 @@
     "type": "global",
     "hasSettings": true,
     "disabled": false
+  },
+  {
+    "display_name": "VidFlix",
+    "value": "vidflix",
+    "version": "1.0",
+    "icon": "https://vidflix.live/favicon.ico",
+    "type": "global",
+    "hasSettings": true,
+    "disabled": false
   }
 ]
