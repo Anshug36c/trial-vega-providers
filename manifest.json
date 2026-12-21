@@ -655,5 +655,14 @@
     "type": "global",
     "hasSettings": true,
     "disabled": false
+  },
+  {
+    "display_name": "Zoryva",
+    "value": "zoryva",
+    "version": "1.0",
+    "icon": "https://zoryva.me/favicon.ico",
+    "type": "global",
+    "hasSettings": true,
+    "disabled": false
   }
 ]
