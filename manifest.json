@@ -601,5 +601,14 @@
     "type": "global",
     "hasSettings": true,
     "disabled": false
+  },
+  {
+    "display_name": "MoviePlex",
+    "value": "movieplex",
+    "version": "1.0",
+    "icon": "https://movieplex.online/favicon.ico",
+    "type": "global",
+    "hasSettings": true,
+    "disabled": false
   }
 ]
