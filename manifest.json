@@ -637,5 +637,14 @@
     "type": "global",
     "hasSettings": true,
     "disabled": false
+  },
+  {
+    "display_name": "PStream",
+    "value": "pstream",
+    "version": "1.0",
+    "icon": "https://pstream.site/favicon.ico",
+    "type": "global",
+    "hasSettings": true,
+    "disabled": false
   }
 ]
