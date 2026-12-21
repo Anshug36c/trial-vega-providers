@@ -88,5 +88,14 @@
     "type": "global",
     "hasSettings": true,
     "disabled": false
+  },
+  {
+    "display_name": "Catflix",
+    "value": "catflix",
+    "version": "1.0",
+    "icon": "https://catflix.mov/favicon.svg?v=4",
+    "type": "global",
+    "hasSettings": true,
+    "disabled": false
   }
 ]
