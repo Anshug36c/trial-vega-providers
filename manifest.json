@@ -151,5 +151,14 @@
     "type": "global",
     "hasSettings": true,
     "disabled": false
+  },
+  {
+    "display_name": "Spacedom",
+    "value": "spacedom",
+    "version": "1.0",
+    "icon": "https://spacedom.live/favicon-96.png",
+    "type": "global",
+    "hasSettings": true,
+    "disabled": false
   }
 ]
