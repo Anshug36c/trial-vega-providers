@@ -457,5 +457,14 @@
     "type": "global",
     "hasSettings": true,
     "disabled": false
+  },
+  {
+    "display_name": "Chillnight",
+    "value": "chillnight",
+    "version": "1.0",
+    "icon": "https://chillnight.cc/favicon.ico",
+    "type": "global",
+    "hasSettings": true,
+    "disabled": false
   }
 ]
