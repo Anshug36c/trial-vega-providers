@@ -628,5 +628,14 @@
     "type": "global",
     "hasSettings": true,
     "disabled": false
+  },
+  {
+    "display_name": "StreamWatch",
+    "value": "streamwatch",
+    "version": "1.0",
+    "icon": "https://streamwatch.online/favicon.ico",
+    "type": "global",
+    "hasSettings": true,
+    "disabled": false
   }
 ]
