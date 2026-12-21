@@ -322,5 +322,14 @@
     "type": "global",
     "hasSettings": true,
     "disabled": false
+  },
+  {
+    "display_name": "Watched",
+    "value": "watched",
+    "version": "1.0",
+    "icon": "https://watched.cx/icon.png",
+    "type": "global",
+    "hasSettings": true,
+    "disabled": false
   }
 ]
