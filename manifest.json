@@ -169,5 +169,14 @@
     "type": "global",
     "hasSettings": true,
     "disabled": false
+  },
+  {
+    "display_name": "Chillflix",
+    "value": "chillflix",
+    "version": "1.0",
+    "icon": "https://www.chillflix.lol/assets/img/favicon.svg",
+    "type": "global",
+    "hasSettings": true,
+    "disabled": false
   }
 ]
