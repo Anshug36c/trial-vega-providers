@@ -250,5 +250,14 @@
     "type": "global",
     "hasSettings": true,
     "disabled": false
+  },
+  {
+    "display_name": "Flixer",
+    "value": "flixer",
+    "version": "1.0",
+    "icon": "https://flixer.gd/assets/icons/favicon.ico",
+    "type": "global",
+    "hasSettings": true,
+    "disabled": false
   }
 ]
