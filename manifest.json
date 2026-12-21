@@ -34,5 +34,14 @@
     "type": "global",
     "hasSettings": true,
     "disabled": false
+  },
+  {
+    "display_name": "Cinezo",
+    "value": "cinezo",
+    "version": "1.0",
+    "icon": "https://cinezo.st/icon.svg",
+    "type": "global",
+    "hasSettings": true,
+    "disabled": false
   }
 ]
