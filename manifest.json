@@ -7,5 +7,14 @@
     "type": "global",
     "hasSettings": true,
     "disabled": false
+  },
+  {
+    "display_name": "AniRaku",
+    "value": "aniraku",
+    "version": "1.0",
+    "icon": "https://www.aniraku.tech/favicon.svg",
+    "type": "global",
+    "hasSettings": true,
+    "disabled": false
   }
 ]
