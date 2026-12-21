@@ -502,5 +502,14 @@
     "type": "global",
     "hasSettings": true,
     "disabled": false
+  },
+  {
+    "display_name": "BowdTV",
+    "value": "bowdtv",
+    "version": "1.0",
+    "icon": "https://bowdtv.com/favicon.ico",
+    "type": "global",
+    "hasSettings": true,
+    "disabled": false
   }
 ]
