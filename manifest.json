@@ -232,5 +232,14 @@
     "type": "global",
     "hasSettings": true,
     "disabled": false
+  },
+  {
+    "display_name": "MeowTV",
+    "value": "meowtv",
+    "version": "1.0",
+    "icon": "https://meowtv.ru/icon-192.png",
+    "type": "global",
+    "hasSettings": true,
+    "disabled": false
   }
 ]
