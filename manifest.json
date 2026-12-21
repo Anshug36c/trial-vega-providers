@@ -403,5 +403,23 @@
     "type": "global",
     "hasSettings": true,
     "disabled": false
+  },
+  {
+    "display_name": "DioStream",
+    "value": "diostream",
+    "version": "1.0",
+    "icon": "https://diostream.cc/favicon.ico",
+    "type": "global",
+    "hasSettings": true,
+    "disabled": false
+  },
+  {
+    "display_name": "Moonflix",
+    "value": "moonflix",
+    "version": "1.0",
+    "icon": "https://moonflix.website/favicon.ico",
+    "type": "global",
+    "hasSettings": true,
+    "disabled": false
   }
 ]
