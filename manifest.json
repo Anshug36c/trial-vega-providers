@@ -484,5 +484,14 @@
     "type": "global",
     "hasSettings": true,
     "disabled": false
+  },
+  {
+    "display_name": "GreyBox",
+    "value": "greybox",
+    "version": "1.0",
+    "icon": "https://www.greyboxtv.stream/favicon.ico",
+    "type": "global",
+    "hasSettings": true,
+    "disabled": false
   }
 ]
